@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>我让 AI 盖住窗外的车声。它把安静的地方调响了 · 药水蝶聊AI</title>
+<meta name="description" content="窗外是高速公路，手边有二十档白噪音。我让 AI 照着关窗后的车声做了第二十一档。戴上耳机，听听你会选哪一个。"><meta name="author" content="药水蝶"><meta name="theme-color" content="#fffdf6"><meta name="format-detection" content="telephone=no"><link rel="canonical" href="https://orzzzl.github.io/yaoshuidie/archives/white-noise/"><meta property="og:url" content="https://orzzzl.github.io/yaoshuidie/archives/white-noise/"><meta property="og:locale" content="zh_CN"><meta property="og:type" content="article"><meta property="og:site_name" content="药水蝶聊AI"><meta property="og:title" content="我让 AI 盖住窗外的车声。它把安静的地方调响了"><meta property="og:description" content="窗外是高速公路，手边有二十档白噪音。我让 AI 照着关窗后的车声做了第二十一档。戴上耳机，听听你会选哪一个。"><meta property="og:image" content="https://orzzzl.github.io/yaoshuidie/assets/avatar.jpg?v=2"><meta property="og:image:width" content="600"><meta property="og:image:height" content="600"><meta property="og:image:alt" content="举着药水瓶的蝴蝶电脑"><meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NiA1NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWQxODIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+CjxnIHRyYW5zZm9ybT0icm90YXRlKC0xMyAyNiAyNykiPgo8cGF0aCBkPSJNMjEgMTNWNmgxNHY3IiBmaWxsPSIjZmZjZTYzIi8+CjxwYXRoIGQ9Ik0yMSAxNnY3Qy0yIDM0IDEyIDUzIDI4IDUyYzE3IDAgMzAtMTkgNy0yOXYtNyIgZmlsbD0iI2ZmZmRmNiIvPgo8cmVjdCB4PSIxOCIgeT0iMTEiIHdpZHRoPSIyMCIgaGVpZ2h0PSI2IiByeD0iMyIgZmlsbD0iI2I4YWJmZiIvPgo8cGF0aCBkPSJNMTEgMzNjMTItOSAxOCA5IDM0IDAgNSAyMy0zOCAyNS0zNCAwWiIgZmlsbD0iI2ZmOTVjZiIvPgo8cGF0aCBkPSJNMTggMzd2Mm05LTF2Mm0tOCA0cTQgMyA3IDAiIHN0cm9rZS13aWR0aD0iMi42Ii8+CjxwYXRoIGQ9Ik0zNiAyOGwyIDIiIHN0cm9rZS13aWR0aD0iMiIvPgo8L2c+CjxwYXRoIGQ9Ik00NSA0cTAgOC03IDkgNyAwIDcgOCAxLTggOC04LTctMS04LTlaIiBmaWxsPSIjZmZkYTViIiBzdHJva2Utd2lkdGg9IjIuMyIvPgo8Y2lyY2xlIGN4PSI2IiBjeT0iMjEiIHI9IjIuNiIgZmlsbD0iI2FjYTFmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjwvc3ZnPgo="><link rel="apple-touch-icon" href="../../assets/avatar.jpg?v=2"><style>:root{color-scheme:light;--paper:#fffdf6;--ink:#211a25;--soft:#655f6b;--lilac:#c0afff;--purple:#6241a5;--yellow:#ffe36d;--line:#ddd9d1}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--paper)}
+body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.74 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;min-height:100vh;min-height:100svh}
+main{flex:1;min-width:0}
+a{color:inherit;text-decoration:none}
+a,button{-webkit-tap-highlight-color:#dcd3ff;touch-action:manipulation}
+a:focus-visible,button:focus-visible{outline:3px solid #7951cf;outline-offset:5px}
+::selection{background:var(--yellow);color:#161220}
+.wrap{width:min(86%,1080px);margin:0 auto}
+.bar,.brand,nav,.strip,.strip h2,.strip a,.foot,.feed,.back,.quiet,.postrow,.datebar,.sharebar{display:flex;align-items:center}
+.bar,.strip,.foot,.postrow,.sharebar{justify-content:space-between}
+.bar{padding:25px 0 13px;gap:20px}
+.brand{gap:9px;font-size:1.38rem;font-weight:900;letter-spacing:-.045em;-webkit-text-stroke:.5px}
+.brand img{transition:transform .22s ease;transform:rotate(-5deg)}
+nav{gap:clamp(18px,3.2vw,42px);font-size:1rem;font-weight:600}
+nav a,.back,.feed,.strip a{display:inline-flex;align-items:center;min-height:44px}
+nav a{position:relative;padding:0 3px;isolation:isolate}
+nav [aria-current]::before{content:"";position:absolute;inset:53% -6px 22%;background:var(--yellow);transform:rotate(-6deg);border-radius:36% 15% 35% 17%;z-index:-1}
+h1,h2,h3,p{margin:0}
+.hero{display:grid;grid-template-columns:51% 49%;align-items:center;padding:clamp(32px,4vw,62px) 0 clamp(42px,5.4vw,80px)}
+.letter{padding:0 0 1.4% 1%}
+.letter h1{width:max-content;position:relative;letter-spacing:-.012em;font-size:clamp(2rem,5.99vw,76px);font-weight:950;line-height:1.34;-webkit-text-stroke:.02em;white-space:nowrap}
+.letter em{font:italic 1000 1.24em/.94 "Arial Black","Helvetica Neue",Arial,sans-serif;letter-spacing:-.045em;display:inline-block;position:relative;isolation:isolate;color:#b8a0ff;-webkit-text-stroke:.027em var(--ink);text-shadow:.035em .045em var(--ink);margin-left:.095em;transform:rotate(-6deg) translateY(-.017em);padding-right:.06em}
+.letter em svg{display:block;width:115%;height:35%;position:absolute;left:-4%;bottom:-24%;z-index:-1;transform:rotate(4deg)}
+.zap{position:absolute;width:.58em;height:.6em;right:-.69em;top:-.26em}
+.hero p{margin:clamp(21px,2.5vw,35px) 0 0;font-size:clamp(1rem,1.53vw,1.25rem);line-height:1.85;font-weight:450;letter-spacing:.015em}
+.hero-art{display:block;width:100%;max-width:100%;height:auto}
+.section{margin-bottom:52px}
+.strip{padding:9px 0 14px;border-bottom:2px solid var(--ink)}
+.strip h2{gap:11px;font-size:1.66rem;font-weight:850;letter-spacing:-.045em;-webkit-text-stroke:.4px}
+.strip h2 svg{width:37px;height:37px;transform:rotate(-6deg)}
+.strip a,.back{font-size:.98rem;gap:8px;font-weight:600}
+.strip a svg,.back svg{width:23px;transition:transform .2s ease}
+.quiet{justify-content:center;padding:clamp(48px,6.3vw,80px) 0;gap:18px;line-height:1.55;color:var(--soft)}
+.quiet svg{width:73px;flex:none}
+.foot{border-top:1px solid var(--line);padding:13px 0 max(26px,env(safe-area-inset-bottom));gap:10px;flex-wrap:wrap;font-size:.9rem;color:var(--soft)}
+.feed{gap:6px}
+.feed svg{width:16px;height:16px}
+.postrow{gap:26px;padding:27px 0;border-bottom:1px solid var(--line)}
+.postrow time,.datebar{font-variant-numeric:tabular-nums;font-size:.94rem;white-space:nowrap;color:var(--soft)}
+.postrow h3{font-size:1.46rem;line-height:1.48;font-weight:750;letter-spacing:-.018em;overflow-wrap:anywhere}
+.postrow p{margin-top:8px;color:var(--soft);line-height:1.75;max-width:46em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.read{max-width:676px;margin:clamp(48px,5vw,82px) auto 5.5rem;overflow-wrap:anywhere}
+.read h1{font-size:clamp(2rem,3.4vw,2.78rem);line-height:1.32;letter-spacing:-.035em;font-weight:850;text-wrap:pretty}
+.datebar{gap:15px;margin-top:18px;line-height:1.55}
+.datebar time:before{content:"";display:inline-block;width:5px;height:5px;background:#ac89fa;border-radius:100%;margin:0 13px 3px 0}
+.prose{margin:2rem 0 3rem;line-height:1.9;font-size:1.18rem;letter-spacing:.012em}
+.prose p,.prose ul,.prose ol,.prose figure{margin:1.15em 0}
+.prose p:first-child{margin-top:0}
+.prose ul,.prose ol{padding-left:1.5em}
+.prose figure{max-width:100%}
+.prose a,.error a{color:var(--purple);text-decoration:underline;text-underline-offset:4px}
+.prose h2,.prose h3{line-height:1.5;margin:1.85em 0 .8em}
+.prose img{display:block;max-width:100%;height:auto;margin:1.55em auto .6em}
+.prose blockquote{margin:1.6em 0;padding-left:1em;border-left:4px solid var(--lilac);color:#4a4450}
+.prose pre{padding:1em;background:#241e2c;color:#fffdf5;font-size:.95rem;line-height:1.7;overflow-x:auto;border-radius:10px}
+.prose :not(pre)>code{padding:.1em .25em;background:#eee9fb}
+.prose table{display:block;overflow:auto;border-collapse:collapse}
+.prose td,.prose th{padding:.42em .8em;border:1px solid var(--line)}
+.prose figcaption{font-size:.9rem;color:var(--soft);text-align:center}
+.sharebar{padding-top:21px;border-top:2px solid var(--ink)}
+button{appearance:none;background:var(--yellow);font:inherit;color:var(--ink);min-height:44px;font-size:.94rem;font-weight:650;padding:6px 20px;border:2px solid var(--ink);border-radius:28px;box-shadow:2px 3px 0 var(--ink);cursor:pointer}
+button:active{box-shadow:none;transform:translate(2px,3px)}
+.copied{color:var(--soft);font-size:.9rem;text-align:right;margin-top:16px;user-select:text}
+.about>img{border:2px solid var(--ink);border-radius:50%;margin-bottom:18px;transform:rotate(-8deg)}
+.about .prose{font-size:1.24rem}
+.archive{max-width:820px}
+.archive h2{margin-top:1.85rem;color:var(--purple);font-size:1.3rem}
+.archive .postrow{padding:19px 0}
+.archive .postrow h3{font-size:1.24rem}
+.turn{display:flex;justify-content:space-between;margin:1.75em 0}
+.credits{font-size:.9rem;color:var(--soft);margin:1.5rem 0}
+@media(hover:hover){
+a:hover{color:var(--purple)}
+.brand:hover img{transform:rotate(12deg)}
+.strip a:hover svg,.back:hover svg{transform:translateX(4px)}
+.postrow:hover h3{text-decoration:underline;text-decoration-color:#c4a4fc;text-underline-offset:.25em}
+}
+@media(max-width:920px){.wrap{width:89%}.hero p{font-size:1.9vw}.bar{padding:18px 0 10px}.section{margin-bottom:32px}}
+@media(max-width:700px){
+.wrap{width:auto;margin-left:max(5.4vw,env(safe-area-inset-left));margin-right:max(5.4vw,env(safe-area-inset-right))}
+.bar{padding:12px 0 8px;gap:10px}
+.brand{font-size:1.15rem;gap:5px}
+.brand img{width:35px;height:35px}
+nav{gap:clamp(10px,3vw,20px);font-size:.94rem}
+nav a{padding:0 4px;min-width:39px;justify-content:center}
+.hero{display:flex;flex-direction:column;align-items:center;padding:30px 0 32px;gap:22px}
+.letter{padding:0;text-align:center}
+.letter h1{margin:0 auto;font-size:clamp(2.1rem,11.75vw,3.9rem);letter-spacing:-.018em;-webkit-text-stroke:.019em}
+.letter p{margin:16px 0 0;font-size:clamp(.94rem,4vw,1.08rem);line-height:1.74;letter-spacing:0}
+.hero-art{width:min(79vw,335px);margin-left:2%}
+.section{margin-bottom:18px}
+.strip{padding:0 0 8px}
+.strip h2{font-size:1.3rem;gap:7px}
+.strip h2 svg{width:29px;height:29px}
+.strip a{font-size:.91rem;gap:5px}
+.strip a svg{width:21px}
+.quiet{padding:42px 0;gap:11px;font-size:.95rem}
+.quiet svg{width:57px}
+.postrow,.archive .postrow{gap:6px;align-items:flex-start;flex-direction:column-reverse;padding:20px 0}
+.postrow h3,.archive .postrow h3{font-size:1.24rem}
+.postrow p{font-size:1rem;line-height:1.7;margin-top:6px}
+.postrow time,.datebar{font-size:.89rem}
+.read{margin:27px auto 3.5rem}
+.read h1{font-size:clamp(1.63rem,7.3vw,2.1rem);line-height:1.38;letter-spacing:-.025em}
+.datebar{margin-top:14px;gap:12px}
+.prose{font-size:1.125rem;line-height:1.85;margin:1.5rem 0 2.15rem;letter-spacing:.01em}
+.prose p{margin:1.04em 0}
+.prose h2{font-size:1.28em}
+.about .prose{font-size:1.11rem}
+.foot{font-size:.82rem}
+}
+@media(max-width:359px){.brand{font-size:1.06rem}.brand img{width:32px;height:32px}nav{font-size:.88rem;gap:7px}.letter p{font-size:.89rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style><link rel="alternate" type="application/rss+xml" title="药水蝶聊AI" href="../../feed.xml"><style>.read{margin-top:clamp(25px,4vw,60px)}
+.read h1{font-size:clamp(1.5rem,6.94vw,2.73rem);line-height:1.44;text-wrap:balance}
+.read h1 span{background:linear-gradient(transparent 84%,#ffde74 84%);box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.datebar a{color:#583799;font-weight:650;min-height:40px;display:inline-flex;align-items:center;gap:.3em;padding:4px 14px;border-radius:26px;background:#f0e9ff;margin-left:auto}
+.datebar a svg{width:19px;height:21px}
+.datebar{margin-top:11px}
+.prose{margin-top:1.25rem}
+.prose .quote{margin:.7em 0;align-items:flex-start;display:flex;line-height:1.72;gap:13px;font-size:.95em;border-radius:0 14px 14px 0;background:#ede6fe85;padding:12px 15px;border-left:4px solid #b497e4}
+.prose .quote.ans{background:#fff1b985;border-color:#e9c456}
+.quote b{white-space:nowrap;font-size:14px;line-height:2.15}.quote span{flex:1}
+.prose .panel{border:1.5px solid var(--ink);border-radius:20px;padding:21px 22px;margin:26px 0 32px;background:#fffefa;box-shadow:3px 3px 0 #24192c;letter-spacing:0;font-size:16px;line-height:1.65;min-width:0;scroll-margin-top:18px}
+.prose .panel h2{font-size:20px;line-height:1.4;margin:0 0 7px;font-weight:750;letter-spacing:-.02em}
+.prose .panel p{margin:8px 0}
+.panel .caption,.fine{font-size:14px;line-height:1.6;color:#645a67}
+.choices{display:flex;gap:10px;margin:14px 0}
+.panel button{padding:6px 14px;font-size:15px;border:1.3px solid;border-radius:13px;font-weight:600;background:white;box-shadow:none}
+.choices button[aria-pressed=true]{background:#24192c;color:white;border-color:#24192c}
+.play button{flex:1;min-width:65px;background:#eee7ff;padding:8px;font-size:17px;font-weight:650}
+.play button:first-child{background:#f9edb1}
+#mix{color:#603486;padding:4px;border:none;text-decoration:underline;text-underline-offset:5px}
+#playstatus{min-height:26px;font-size:14px;color:#5f447b}
+.progression{height:6px;background:#ebe7e2;border-radius:10px;overflow:hidden;margin:0 0 8px}
+.progression i{display:block;width:0%;background:#8053a9;height:100%}
+.panel .controls{display:flex;align-items:center;gap:15px;flex-wrap:wrap;margin-top:5px}
+#reveal{background:#ffdf70}#reveal:disabled{opacity:.65}.panel [hidden],#figure:empty{display:none}
+#results{font-size:15px;background:#f6f1fe;padding:10px 13px;border-radius:12px;margin:10px 0}
+.panel svg{display:block;width:100%;margin:8px 0 3px;overflow:visible}
+.panel table{display:table;width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+.panel th,.panel td{padding:7px 3px;text-align:right;border:none;border-bottom:1px solid var(--line);font-weight:500}
+.panel td:first-child,.panel th:first-child{text-align:left}.panel th{font-size:13px;color:#645a67}
+.panel details,#direct{margin:17px 0 0;font-size:14px;color:#645a67}.panel summary{min-height:27px;cursor:pointer}
+#chart b{font-size:17px}
+@media(max-width:700px){
+.header{padding:0}.read{margin-top:21px}.prose .quote{gap:10px;padding:10px 12px}.quote b{font-size:13px}
+.prose .panel{padding:18px 15px}.choices{gap:6px}.panel button{font-size:14px;padding:6px 11px}.play button{font-size:16px;padding:6px}
+}
+@media(max-width:370px){
+.prose .quote{display:block}.quote b{display:block}.panel table{font-size:14px}.prose .panel h2{font-size:18px}.datebar{font-size:13px;gap:3px}.datebar a{padding:4px 10px}
+}
+</style></head>
+<body><header class="bar wrap"><a class="brand" href="../../"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NiA1NiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWQxODIyIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+CjxnIHRyYW5zZm9ybT0icm90YXRlKC0xMyAyNiAyNykiPgo8cGF0aCBkPSJNMjEgMTNWNmgxNHY3IiBmaWxsPSIjZmZjZTYzIi8+CjxwYXRoIGQ9Ik0yMSAxNnY3Qy0yIDM0IDEyIDUzIDI4IDUyYzE3IDAgMzAtMTkgNy0yOXYtNyIgZmlsbD0iI2ZmZmRmNiIvPgo8cmVjdCB4PSIxOCIgeT0iMTEiIHdpZHRoPSIyMCIgaGVpZ2h0PSI2IiByeD0iMyIgZmlsbD0iI2I4YWJmZiIvPgo8cGF0aCBkPSJNMTEgMzNjMTItOSAxOCA5IDM0IDAgNSAyMy0zOCAyNS0zNCAwWiIgZmlsbD0iI2ZmOTVjZiIvPgo8cGF0aCBkPSJNMTggMzd2Mm05LTF2Mm0tOCA0cTQgMyA3IDAiIHN0cm9rZS13aWR0aD0iMi42Ii8+CjxwYXRoIGQ9Ik0zNiAyOGwyIDIiIHN0cm9rZS13aWR0aD0iMiIvPgo8L2c+CjxwYXRoIGQ9Ik00NSA0cTAgOC03IDkgNyAwIDcgOCAxLTggOC04LTctMS04LTlaIiBmaWxsPSIjZmZkYTViIiBzdHJva2Utd2lkdGg9IjIuMyIvPgo8Y2lyY2xlIGN4PSI2IiBjeT0iMjEiIHI9IjIuNiIgZmlsbD0iI2FjYTFmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjwvc3ZnPgo=" alt="" width="44" height="44">药水蝶</a><nav aria-label="站内导航"><a href="../../">首页</a><a href="../../archives/">归档</a><a href="../../about/">关于</a></nav></header>
+<main class="wrap"><article class="read"><h1><span>我让 AI 盖住窗外的车声。它把安静的地方调响了</span></h1><div class="datebar">药水蝶 <time datetime="2027-01-01">2027.01.01</time><a href="#listen"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" aria-hidden="true"><path d="M2 9v4m4-8v12m5-15v18m5-14v10m4-7v4"/></svg>去盲听</a></div><div class="prose"><p>我买了台白噪音机，想盖住窗外高速公路上的胎噪。机器给了我二十个选择。我干脆把窗户开一次、关一次，再把机器从头按到尾，录了四段视频发给 AI。</p><p class="quote"><b>我问</b><span>「你能帮我判断一下哪个白噪音是掩盖高速胎噪最好的吗？」</span></p><p class="quote ans"><b>AI</b><span>「关窗睡觉，我会选第 5 档 Amber。开窗选第 6 档 Cream。」</span></p><p class="quote"><b>我追问</b><span>「如果可以外接一个音箱，你会设计一个怎么样的白噪音？……我只在乎关窗睡觉的时候。」</span></p><p class="quote ans"><b>AI</b><span>「我已经做好了，你可以直接听。」</span></p><section id="listen" class="panel" aria-labelledby="listenTitle">
+<h2 id="listenTitle">先盲听，哪段车声更容易忽略？</h2>
+<p class="caption">每段 6.51 秒，车声完全相同。A、B 叠加了不同的底噪，顺序随机。请先把音量调低。</p>
+<div id="blind" hidden>
+<div class="choices play"><button type="button">▶ 原声</button><button type="button">▶ A</button><button type="button">▶ B</button></div>
+<div class="progression"><i id="fill"></i></div>
+<div id="playstatus" role="status">点一下播放，再点一下停止。</div>
+<a id="direct" hidden>单独打开这段录音</a>
+<div class="controls"><button type="button" id="reveal">揭晓 A 和 B</button><button type="button" id="mix">重新打乱</button></div>
+<p id="results" hidden aria-live="polite"></p>
+</div>
+<noscript><p><a href="clip0.wav">听原声</a>　<a href="clip1.wav">听第 5 档</a>　<a href="clip2.wav">听定制版</a></p></noscript>
+<p class="fine">录音叠加模拟。两条底噪先按 A 加权功率对齐，再分别混入车声。成品总响度未统一。</p>
+</section>
+<p>它从关窗录音里挑出几次车经过的片段，跟车少的时候比，找出哪些频率冒了头。再用随机噪声照着那个轮廓捏出一条平稳的底噪。低处补了约 280 Hz 那一带，中间补了约 850 Hz，往高处慢慢收。</p><p>拿同一段车声试，在 710 到 1120 Hz 这一段，响的时候和静的时候相差 6.1 分贝。叠上第 5 档，差 5.2。换成定制版，差 2.9。</p><p>再翻细账。跟原声比，定制版在这个频段里，响的那头高了 2.3 分贝，静的那头却高了 5.4 分贝。</p><p>我原来一心想把山头削掉。它把山谷填了。</p><p>还有个扫兴的数字。把频带放宽，两版的起伏都在 3.5 分贝左右。定制版赢在我挑出来的这段频率。枕头边留哪一个，我倒想先把这两段声音的名字藏起来。</p><section class="panel" id="figure" aria-label="频带起伏对比"></section><p class="fine">对话有删节，语音转写已校正。本文含有 AI 生成或辅助创作的内容。</p></div><script>(function(){const get=id=>document.getElementById(id);const clips=['clip0.wav','clip1.wav','clip2.wav'];
+const buttons=Array.from(get('blind').querySelectorAll('.play button'));
+const audio=new Audio();
+audio.setAttribute('playsinline','');
+audio.preload='none';
+const labels=['原声','A','B'], names=['关窗原声','机器第 5 档 Amber','定制版'];
+let order,active=-1,version=0;
+const message=s=>get('playstatus').textContent=s;
+function paint(){
+ buttons.forEach((b,i)=>{
+  b.setAttribute('aria-pressed',String(active===i));
+  b.textContent=(active===i?'■ ':'▶ ')+labels[i];
+ });
+}
+function stop(){
+ version++;audio.pause();active=-1;
+ get('fill').style.width='0%';get('direct').hidden=true;paint();
+}
+function mix(){
+ stop();order=Math.random()<.5?[0,1,2]:[0,2,1];
+ get('results').hidden=true;get('reveal').disabled=false;
+}
+function onfail(id){
+ if(id!==version||active<0)return;
+ stop();message('暂时播不了。可重试，或点下方链接。');
+ get('direct').hidden=false;
+}
+audio.ontimeupdate=()=>{if(active>=0)get('fill').style.width=Math.min(100,audio.currentTime/6.51*100)+'%'};
+audio.onplaying=()=>{if(active>=0)message('正在播放 '+labels[active]+'…')};
+audio.onended=()=>{if(active>=0){message(labels[active]+' 已播完。可以重听或切换。');stop()}};
+audio.onerror=()=>onfail(version);
+buttons.forEach((b,i)=>b.onclick=()=>{
+ const prev=active;stop();
+ if(prev===i){message('已停止。');return}
+ const id=version;
+ active=i;paint();message('正在加载 '+labels[i]+'…');
+ audio.src=clips[order[i]];get('direct').href=clips[order[i]];
+ try{const pending=audio.play();if(pending)pending.catch(()=>onfail(id))}catch(e){onfail(id)}
+});
+get('reveal').onclick=()=>{
+ get('results').textContent='A 是'+names[order[1]]+'，B 是'+names[order[2]]+'。';
+ get('results').hidden=false;get('reveal').disabled=true;
+};
+get('mix').onclick=()=>{mix();message('已重新抽签，可以再听一轮。')};
+window.addEventListener('pagehide',stop);
+mix();get('blind').hidden=false;
+const data={"frequencyBinsHz":{"low":[225,350],"mid":[710,1120],"full":[45,14125]},"t":[0.31,0.35,0.39,0.43,0.47,0.51,0.55,0.59,0.63,0.67,0.71,0.75,0.79,0.83,0.87,0.91,0.95,0.99,1.03,1.07,1.11,1.15,1.19,1.23,1.27,1.31,1.35,1.39,1.43,1.47,1.51,1.55,1.59,1.63,1.67,1.71,1.75,1.79,1.83,1.87,1.91,1.95,1.99,2.03,2.07,2.11,2.15,2.19,2.23,2.27,2.31,2.35,2.39,2.43,2.47,2.51,2.55,2.59,2.63,2.67,2.71,2.75,2.79,2.83,2.87,2.91,2.95,2.99,3.03,3.07,3.11,3.15,3.19,3.23,3.27,3.31,3.35,3.39,3.43,3.47,3.51,3.55,3.59,3.63,3.67,3.71,3.75,3.79,3.83,3.87,3.91,3.95,3.99,4.03,4.07,4.11,4.15,4.19,4.23,4.27,4.31,4.35,4.39,4.43,4.47,4.51,4.55,4.59,4.63,4.67,4.71,4.75,4.79,4.83,4.87,4.91,4.95,4.99,5.03,5.07,5.11,5.15,5.19,5.23,5.27,5.31,5.35,5.39,5.43,5.47,5.51,5.55,5.59,5.63,5.67,5.71,5.75,5.79,5.83,5.87,5.91,5.95,5.99,6.03,6.07,6.11,6.15,6.19],"bands":{"low":[{"db":[-31.217,-30.377,-30.306,-30.46,-30.624,-31.557,-33.101,-33.475,-33.428,-33.527,-33.333,-32.634,-32.042,-31.109,-30.155,-29.671,-29.336,-28.792,-28.517,-28.265,-27.764,-27.565,-27.688,-27.864,-28.315,-29.222,-29.85,-30.233,-30.63,-30.443,-29.808,-29.305,-28.866,-28.52,-28.445,-28.528,-28.672,-29.066,-29.435,-29.362,-29.01,-28.563,-27.946,-27.542,-27.62,-28.026,-28.415,-28.649,-28.653,-28.486,-27.977,-27.605,-27.684,-28.107,-28.667,-29.121,-29.019,-28.658,-28.263,-28.028,-28.245,-29.007,-29.702,-30.053,-30.191,-30.247,-30.423,-31.231,-32.401,-32.878,-32.79,-32.932,-32.634,-32.371,-32.722,-33.445,-33.961,-34.505,-34.931,-34.743,-34.536,-34.653,-34.858,-35.247,-35.956,-35.868,-35.01,-34.521,-34.194,-34.116,-34.267,-34.334,-34.151,-33.736,-33.37,-33.482,-33.867,-34.317,-34.859,-35.067,-34.584,-33.109,-31.161,-29.957,-29.247,-28.876,-29.135,-30.081,-31.097,-32.095,-33.144,-33.723,-33.979,-34.184,-34.307,-34.237,-34.021,-33.803,-33.653,-33.603,-33.76,-34.312,-35.066,-36.023,-36.876,-37.611,-38.015,-38.113,-37.854,-38.08,-38.538,-38.835,-39.39,-40.644,-41.731,-41.756,-41.225,-40.671,-40.408,-40.221,-40.228,-40.412,-40.443,-40.181,-39.959,-39.883,-40.065,-40.166],"span":11.267974,"p10":-39.532349,"p90":-28.264375},{"db":[-28.861,-28.815,-28.863,-29.031,-29.003,-29.036,-29.487,-30.016,-30.297,-30.305,-30.386,-30.402,-30.08,-29.116,-28.032,-27.435,-27.044,-26.501,-26.467,-26.71,-26.342,-26.124,-26.384,-26.451,-26.506,-27.195,-27.685,-27.808,-28.092,-28.263,-27.851,-27.395,-27.023,-26.822,-26.921,-27.165,-27.428,-27.85,-28.108,-28.063,-27.893,-27.553,-27.086,-26.727,-26.51,-26.642,-26.756,-26.588,-26.417,-26.244,-25.789,-25.649,-26.094,-26.837,-27.651,-28.037,-27.766,-27.428,-27.082,-27.001,-27.491,-28.31,-28.865,-28.964,-28.656,-28.272,-28.118,-28.334,-28.738,-29.126,-29.788,-30.64,-30.835,-30.7,-30.678,-30.801,-30.706,-30.454,-30.317,-30.235,-30.027,-29.936,-30.077,-30.348,-30.546,-30.264,-29.854,-29.554,-29.168,-28.93,-28.939,-29.112,-29.437,-29.622,-29.528,-29.668,-29.696,-29.492,-29.636,-29.954,-30.021,-29.673,-28.804,-28.198,-27.854,-27.71,-27.858,-28.561,-29.31,-29.903,-30.478,-31.129,-31.437,-31.106,-30.778,-30.685,-30.837,-30.978,-30.969,-31.089,-31.006,-30.817,-30.729,-30.988,-31.182,-31.216,-31.05,-30.909,-30.64,-30.346,-30.291,-30.328,-30.417,-31.003,-31.755,-31.912,-31.898,-32.062,-31.963,-31.702,-31.664,-32.005,-32.256,-32.012,-31.946,-32.461,-32.775,-32.451],"span":4.591943,"p10":-31.281327,"p90":-26.689383},{"db":[-28.899,-28.342,-28.078,-27.982,-27.76,-28.012,-28.78,-29.529,-30.307,-30.547,-30.161,-29.805,-29.379,-28.849,-28.342,-27.902,-27.492,-27.205,-26.969,-26.574,-26.241,-26.047,-25.822,-25.78,-26.16,-26.788,-27.42,-28.158,-28.797,-28.95,-28.566,-27.984,-27.523,-27.087,-26.81,-26.66,-26.613,-26.843,-27.156,-27.263,-27.405,-27.506,-26.957,-26.665,-26.985,-27.384,-27.501,-27.633,-27.331,-26.72,-26.285,-26.131,-26.15,-26.432,-26.967,-27.074,-26.626,-26.473,-26.456,-26.402,-26.551,-27.083,-27.372,-27.443,-27.389,-27.503,-27.978,-28.515,-28.856,-28.916,-28.717,-28.412,-28.245,-28.351,-28.473,-28.762,-29.144,-29.34,-29.1,-28.973,-29.073,-29.164,-29.477,-30.373,-31.427,-31.162,-30.309,-29.851,-29.327,-29.076,-29.438,-30.158,-30.612,-30.723,-30.518,-30.297,-29.811,-29.228,-29.078,-29.19,-29.075,-28.625,-27.961,-27.323,-26.777,-26.565,-26.771,-27.31,-27.889,-28.503,-29.043,-29.632,-30.156,-30.562,-31.004,-31.08,-30.543,-30.308,-30.367,-30.337,-30.323,-30.567,-30.796,-30.865,-30.944,-31.114,-31.488,-31.636,-31.428,-30.897,-30.69,-30.744,-30.877,-31.028,-31.009,-30.665,-30.027,-29.429,-29.201,-29.554,-30.277,-31.055,-31.9,-32.712,-33.085,-33.141,-33.486,-33.744],"span":4.413068,"p10":-31.014798,"p90":-26.60173}],"mid":[{"db":[-32.303,-32.509,-32.781,-32.958,-33.13,-33.577,-34.346,-35.0,-34.972,-34.788,-34.695,-34.345,-34.173,-34.155,-33.994,-33.878,-33.965,-33.926,-34.032,-34.243,-34.303,-34.074,-33.679,-33.095,-32.131,-31.164,-30.521,-30.329,-30.396,-30.443,-30.639,-30.929,-30.887,-30.747,-31.066,-31.411,-31.492,-31.809,-32.134,-32.191,-32.002,-31.982,-31.722,-31.356,-31.341,-31.646,-31.798,-31.94,-32.167,-32.062,-31.765,-31.72,-31.658,-31.647,-31.563,-31.359,-31.36,-31.561,-31.75,-32.198,-32.991,-33.44,-33.615,-33.718,-33.723,-33.651,-33.516,-33.373,-33.26,-33.209,-33.097,-32.943,-32.772,-32.697,-32.708,-32.579,-32.388,-32.399,-32.514,-32.592,-32.773,-33.08,-33.221,-33.101,-32.856,-32.905,-33.026,-33.17,-33.182,-32.843,-32.559,-32.519,-32.469,-32.438,-32.704,-32.989,-33.018,-32.878,-32.836,-32.88,-32.8,-32.616,-32.601,-32.685,-32.838,-33.108,-33.518,-33.831,-34.18,-34.365,-34.168,-33.966,-33.856,-33.779,-33.84,-34.211,-34.595,-35.071,-35.534,-35.809,-35.843,-35.897,-35.983,-35.966,-36.24,-36.738,-37.248,-37.567,-37.519,-37.276,-37.083,-36.962,-37.141,-37.614,-38.034,-38.38,-38.723,-38.981,-39.368,-39.597,-39.205,-38.742,-38.533,-38.272,-37.893,-37.624,-37.556,-37.518],"span":6.062527,"p10":-37.53027,"p90":-31.467743},{"db":[-32.058,-32.231,-32.46,-32.636,-32.79,-33.291,-34.169,-34.825,-34.743,-34.543,-34.413,-33.903,-33.62,-33.599,-33.426,-33.312,-33.459,-33.48,-33.595,-33.79,-33.802,-33.615,-33.329,-32.869,-32.034,-31.081,-30.442,-30.247,-30.253,-30.23,-30.473,-30.819,-30.756,-30.589,-30.89,-31.201,-31.226,-31.513,-31.901,-32.013,-31.765,-31.673,-31.447,-31.083,-31.011,-31.313,-31.521,-31.707,-31.929,-31.812,-31.478,-31.387,-31.273,-31.239,-31.195,-31.019,-31.064,-31.327,-31.529,-31.926,-32.686,-33.064,-33.12,-33.155,-33.16,-33.068,-32.958,-32.856,-32.758,-32.756,-32.727,-32.544,-32.352,-32.348,-32.415,-32.331,-32.174,-32.147,-32.136,-32.121,-32.285,-32.637,-32.805,-32.755,-32.595,-32.63,-32.727,-32.912,-32.977,-32.656,-32.327,-32.254,-32.248,-32.285,-32.588,-32.968,-33.087,-32.954,-32.85,-32.815,-32.675,-32.414,-32.341,-32.374,-32.482,-32.755,-33.205,-33.507,-33.834,-34.066,-33.895,-33.721,-33.716,-33.708,-33.724,-34.018,-34.347,-34.756,-35.181,-35.475,-35.483,-35.472,-35.591,-35.58,-35.705,-36.122,-36.587,-36.739,-36.642,-36.443,-36.236,-36.027,-36.034,-36.334,-36.824,-37.299,-37.652,-37.935,-38.245,-38.31,-37.864,-37.428,-37.219,-37.014,-36.681,-36.373,-36.278,-36.287],"span":5.19501,"p10":-36.394123,"p90":-31.199113},{"db":[-30.643,-30.864,-31.041,-30.886,-30.757,-30.921,-31.15,-31.344,-31.327,-31.137,-30.934,-30.687,-30.562,-30.494,-30.418,-30.503,-30.673,-30.563,-30.555,-30.79,-30.773,-30.476,-30.202,-29.971,-29.431,-28.833,-28.483,-28.497,-28.568,-28.454,-28.514,-28.668,-28.574,-28.431,-28.668,-28.79,-28.612,-28.795,-29.148,-29.389,-29.622,-30.064,-29.854,-29.266,-29.003,-29.256,-29.524,-29.667,-29.997,-30.129,-29.79,-29.504,-29.572,-29.82,-29.969,-29.83,-29.615,-29.514,-29.464,-29.551,-29.941,-30.411,-30.689,-30.693,-30.544,-30.329,-30.118,-29.905,-29.746,-29.871,-30.097,-30.133,-29.984,-30.039,-29.958,-29.755,-29.834,-30.123,-30.219,-30.356,-30.577,-30.613,-30.542,-30.434,-30.239,-30.216,-30.182,-30.28,-30.458,-30.465,-30.324,-30.3,-30.075,-29.659,-29.427,-29.329,-29.264,-29.19,-29.275,-29.479,-29.601,-29.747,-30.083,-30.347,-30.417,-30.515,-30.722,-30.958,-31.285,-31.53,-31.671,-31.7,-31.62,-31.429,-31.51,-31.701,-31.575,-31.454,-31.529,-31.537,-31.465,-31.519,-31.629,-31.752,-31.94,-32.096,-32.295,-32.44,-32.107,-31.784,-31.79,-31.852,-31.977,-32.432,-32.717,-32.639,-32.435,-32.268,-32.226,-32.156,-32.121,-32.248,-32.382,-32.302,-32.121,-31.958,-31.959,-31.942],"span":2.922132,"p10":-32.09925,"p90":-29.177118}],"full":[{"db":[-26.494,-26.117,-26.066,-26.213,-26.471,-27.09,-27.965,-28.432,-28.544,-28.583,-28.545,-28.252,-28.008,-27.622,-27.138,-26.829,-26.571,-26.121,-25.812,-25.567,-25.222,-25.04,-25.032,-25.005,-25.02,-25.146,-25.141,-25.167,-25.292,-25.197,-25.008,-24.836,-24.52,-24.259,-24.298,-24.405,-24.555,-24.953,-25.249,-25.128,-24.786,-24.391,-23.889,-23.503,-23.419,-23.599,-23.774,-23.823,-23.834,-23.831,-23.659,-23.539,-23.669,-24.012,-24.333,-24.549,-24.6,-24.519,-24.372,-24.328,-24.553,-25.057,-25.62,-26.059,-26.407,-26.637,-26.795,-27.155,-27.499,-27.541,-27.445,-27.366,-27.12,-27.036,-27.247,-27.486,-27.662,-27.96,-28.216,-28.218,-28.257,-28.469,-28.567,-28.512,-28.511,-28.492,-28.277,-28.111,-27.966,-27.76,-27.625,-27.644,-27.714,-27.74,-27.848,-28.049,-28.21,-28.298,-28.453,-28.604,-28.562,-28.107,-27.372,-26.852,-26.514,-26.316,-26.531,-27.118,-27.694,-28.233,-28.726,-28.909,-28.959,-29.033,-29.071,-29.15,-29.257,-29.387,-29.515,-29.662,-29.832,-30.185,-30.621,-31.047,-31.491,-31.952,-32.217,-32.32,-32.255,-32.233,-32.316,-32.441,-32.733,-33.285,-33.846,-34.134,-34.262,-34.336,-34.452,-34.471,-34.366,-34.287,-34.227,-34.049,-33.787,-33.569,-33.526,-33.507],"span":8.559844,"p10":-32.891018,"p90":-24.331174},{"db":[-23.815,-23.778,-23.748,-23.823,-23.941,-24.113,-24.43,-24.73,-24.937,-25.056,-25.069,-24.945,-24.766,-24.345,-23.795,-23.458,-23.266,-22.978,-22.936,-23.105,-22.989,-22.833,-22.841,-22.711,-22.515,-22.555,-22.609,-22.634,-22.758,-22.799,-22.695,-22.542,-22.274,-22.057,-22.131,-22.336,-22.522,-22.85,-23.14,-23.1,-22.827,-22.556,-22.282,-21.931,-21.656,-21.655,-21.71,-21.67,-21.69,-21.747,-21.672,-21.658,-21.901,-22.356,-22.772,-22.913,-22.837,-22.725,-22.6,-22.648,-22.971,-23.417,-23.765,-23.884,-23.818,-23.689,-23.588,-23.638,-23.74,-23.829,-24.026,-24.253,-24.261,-24.287,-24.428,-24.551,-24.594,-24.639,-24.7,-24.788,-24.832,-24.855,-24.86,-24.831,-24.733,-24.512,-24.304,-24.243,-24.184,-24.113,-24.16,-24.307,-24.448,-24.482,-24.448,-24.457,-24.428,-24.277,-24.286,-24.433,-24.489,-24.332,-24.059,-23.844,-23.669,-23.568,-23.653,-23.958,-24.307,-24.613,-24.871,-25.1,-25.221,-25.16,-25.056,-25.083,-25.217,-25.321,-25.32,-25.33,-25.339,-25.354,-25.377,-25.515,-25.725,-25.858,-25.763,-25.632,-25.508,-25.404,-25.403,-25.476,-25.599,-25.899,-26.181,-26.24,-26.242,-26.297,-26.193,-26.013,-25.96,-26.036,-26.098,-26.077,-26.068,-26.154,-26.185,-26.046],"span":3.520239,"p10":-25.870352,"p90":-22.350113},{"db":[-24.006,-23.749,-23.609,-23.595,-23.62,-23.885,-24.352,-24.808,-25.115,-25.136,-24.977,-24.848,-24.673,-24.456,-24.225,-23.982,-23.738,-23.52,-23.347,-23.139,-22.928,-22.791,-22.66,-22.602,-22.687,-22.866,-23.044,-23.266,-23.443,-23.377,-23.181,-22.922,-22.617,-22.338,-22.257,-22.199,-22.142,-22.323,-22.582,-22.654,-22.616,-22.552,-22.233,-21.958,-21.967,-22.215,-22.383,-22.409,-22.273,-22.068,-21.921,-21.933,-22.087,-22.411,-22.783,-22.839,-22.592,-22.476,-22.451,-22.431,-22.57,-22.981,-23.318,-23.457,-23.515,-23.563,-23.612,-23.708,-23.852,-24.0,-24.073,-23.991,-23.747,-23.639,-23.532,-23.497,-23.703,-24.006,-24.102,-24.239,-24.433,-24.532,-24.663,-24.891,-25.093,-25.081,-24.841,-24.619,-24.389,-24.23,-24.205,-24.304,-24.402,-24.438,-24.382,-24.311,-24.254,-24.175,-24.188,-24.284,-24.297,-24.135,-23.905,-23.692,-23.477,-23.403,-23.574,-23.911,-24.226,-24.496,-24.697,-24.884,-25.024,-25.125,-25.301,-25.431,-25.322,-25.271,-25.344,-25.388,-25.396,-25.471,-25.563,-25.654,-25.731,-25.862,-26.073,-26.11,-25.939,-25.782,-25.747,-25.821,-25.993,-26.18,-26.22,-26.105,-25.821,-25.597,-25.633,-25.835,-26.059,-26.297,-26.478,-26.505,-26.457,-26.475,-26.655,-26.831],"span":3.483644,"p10":-25.884884,"p90":-22.40124}]}};function graph(){
+ const box=get('figure');box.innerHTML=('<h2>同一段车声，三条曲线</h2><p class="caption">纵轴是录音的相对电平（dB）。看每条线自身的高低落差，曲线越高，声音能量越大。</p><div class="choices"><button data-band="low">低频</button><button data-band="mid">中频</button><button data-band="full">宽频</button></div><div id="chart" aria-live="polite"></div><details><summary>怎么算出来的？</summary><p>同一段车声分别和两种底噪相加。去掉两端淡入淡出，每段分析 0.13 到 6.38 秒，使用 200 毫秒 Hann 窗，每 40 毫秒计算一次频谱，做 A 加权后再将连续 5 帧的频带功率平均，得到 148 个点。频率边界按 5 Hz 的实际频点标注。</p><p>「静」和「响」取平滑后功率的第 10 和第 90 百分位，转为分贝后相减。表内先算差，最后四舍五入。这里只量录音的起伏，无法推出卧室里减少了多少分贝或睡眠会不会改善。定制时用过这段车声，换一晚还要另测。</p></details>');
+ const buttons=[...box.querySelectorAll('[data-band]')],names=['原声','第 5 档','定制版'],colors=['#4b5869','#a24c1c','#6940bf'];
+ const plot=key=>{
+  buttons.forEach(b=>b.setAttribute('aria-pressed',b.dataset.band===key));
+  let series=data.bands[key],all=series.flatMap(s=>s.db),lo=5*Math.floor(Math.min(...all)/5),hi=5*Math.ceil(Math.max(...all)/5);
+  let y=v=>14+151*(hi-v)/(hi-lo),x=t=>44+358*t/6.51;
+  let svg='<svg viewBox="0 0 410 196" role="img" aria-label="三段录音的频带电平随时间变化，统计见下表" style="font-size:14px;fill:#675c6a">';
+  for(let v=lo;v<=hi;v+=5)svg+='<line x1="42" x2="405" y1="'+y(v)+'" y2="'+y(v)+'" stroke="#e5dfda"/><text x="33" text-anchor="end" y="'+(y(v)+5)+'">'+v+'</text>';
+  for(let t=0;t<7;t+=2)svg+='<text x="'+x(t)+'" y="188" text-anchor="middle">'+t+' s</text>';
+  let tab='<table><thead><tr><th>电平 / dB</th><th>静</th><th>响</th><th>起伏</th></tr></thead><tbody>';
+  series.forEach((s,j)=>{
+   svg+='<polyline points="'+s.db.map((v,k)=>x(data.t[k]).toFixed(1)+','+y(v).toFixed(1)).join(' ')+'" stroke="'+colors[j]+'" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none" '+(j===0?'stroke-dasharray="5 4"':'')+'/>';
+   tab+='<tr><td style="color:'+colors[j]+';font-weight:700">'+['┄','━','━'][j]+' '+names[j]+'</td><td>'+s.p10.toFixed(1)+'</td><td>'+s.p90.toFixed(1)+'</td><td><b>'+s.span.toFixed(1)+'</b></td></tr>';
+  });
+  get('chart').innerHTML='<span class="fine">'+data.frequencyBinsHz[key].join(' – ')+' Hz</span>'+svg+'</svg>'+tab+'</tbody></table>'
+ };
+ buttons.forEach(b=>b.onclick=()=>plot(b.dataset.band));plot('mid')
+}
+graph();})();</script><div class="sharebar"><a class="back" href="../../">更多随笔<svg viewBox="0 0 28 20" stroke="currentColor" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 10Q14 9 25 10M17 3L25 10 17 17"/></svg></a><button type="button" id="copy" data-link="https://orzzzl.github.io/yaoshuidie/archives/white-noise/" hidden>复制链接</button></div><div class="copied" role="status" id="status"></div><script>
+(function(){const b=document.getElementById('copy'),s=document.getElementById('status');b.hidden=false;b.onclick=async function(){let url=b.dataset.link,ok=false;
+try{await navigator.clipboard.writeText(url);ok=true}catch(e){let t=document.createElement('textarea');t.value=url;t.readOnly=true;t.style.cssText='position:fixed;top:0;opacity:0';document.body.appendChild(t);t.select();t.setSelectionRange(0,t.value.length);try{ok=document.execCommand('copy')}catch(e){}t.remove()}
+s.textContent=ok?'已复制，可以发给微信好友了。':'长按复制链接 '+url;}})();
+</script></article></main>
+<footer class="wrap foot"><span>© 2026 药水蝶聊AI</span><a class="feed" href="../../feed.xml" aria-label="订阅药水蝶聊AI的RSS"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="5" cy="19" r="1.5" fill="currentColor"/><path d="M4 11a9 9 0 019 9M4 4a16 16 0 0116 16"/></svg>RSS 订阅</a></footer></body></html>
